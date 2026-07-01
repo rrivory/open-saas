@@ -9,6 +9,7 @@ import {
   marketingNavigationItems,
 } from "./components/NavBar/constants";
 import { CookieConsentBanner } from "./components/cookie-consent/Banner";
+import { KnocketWidget } from "./components/KnocketWidget";
 
 /**
  * use this component to wrap all child components
@@ -66,6 +67,7 @@ export function App() {
       </div>
       <Toaster position="bottom-right" />
       <CookieConsentBanner />
+      <KnocketWidget />
     </>
   );
 }
